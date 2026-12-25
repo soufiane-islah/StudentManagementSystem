@@ -8,6 +8,10 @@ public class StudentService {
     private ArrayList<Student> students = new ArrayList<>();
 
     public void addStudent(Student student) {
+        if (searchStudent(student.getId()) != null) {
+            System.out.println("ID already exists!");
+            return;
+        }
         students.add(student);
         System.out.println("Student added successfully!");
     }
