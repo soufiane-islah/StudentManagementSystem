@@ -7,6 +7,12 @@ public abstract class Person {
     private int age;
 
     public Person(String name, int age) {
+        if (name.isBlank()) {
+            throw new IllegalArgumentException("Name cannot be empty.");
+        }
+        if (age <= 0) {
+            throw new IllegalArgumentException("Age must be positive.");
+        }
         this.name = name;
         this.age = age;
     }

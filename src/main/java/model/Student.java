@@ -7,6 +7,9 @@ public class Student extends Person {
 
     public Student(int id, String name, int age, double grade) {
         super(name, age);
+        if (grade < 0 || grade > 20) {
+            throw new IllegalArgumentException("Grade must be between 0 and 20.");
+        }
         this.id = id;
         this.grade = grade;
     }

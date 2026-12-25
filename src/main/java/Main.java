@@ -45,6 +45,8 @@ public class Main {
                 }
             } catch (NumberFormatException e) {
                 System.out.println("Invalid number, try again.");
+            } catch (IllegalArgumentException e) {
+                System.out.println(e.getMessage());
             }
         } while (choice != 0);
     }
